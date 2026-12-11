@@ -1,0 +1,36 @@
+id,subject,body
+10482,Double charged for subscription & meal pass,"Hi, I was charged twice for my March subscription. Please refund one payment today, this is urgent. Order #10482"
+FF-102,Missing fries and drinks in delivery,"Our family combo arrived 20 minutes ago from BurgerHub via courier, and both large fries plus two milkshakes are missing from the sealed bag. Order #FF-102."
+FF-103,Cold food and spilled soup,The spicy chicken ramen spilled inside the paper bag and everything arrived stone cold after sitting at the restaurant for 45 minutes.
+FF-104,App crashes on Apple Pay checkout,"Every time I tap Apple Pay on the iOS mobile app v4.2, the screen freezes for 3 seconds and crashes back to my home screen."
+FF-105,Promo code BOGO50 did not apply,"I entered the BOGO50 coupon at checkout and saw the discount preview, but my card was charged the full $34.80 anyway."
+FF-106,Severe allergen mix-up in order,"URGENT: I explicitly selected nut-free and dairy-free modifications for my child's meal, and you delivered a peanut satay wrap. This is a medical safety issue!"
+FF-107,Locked out of rewards account,"I changed my phone number last week and now your 2FA SMS code goes to my old number. I cannot log in to use my 2,400 loyalty points."
+FF-108,Driver marked delivered but nothing arrived,"The tracking map shows my pizza was delivered 15 minutes ago, but there is nothing at my front porch and the driver is not answering calls."
+FF-109,Thanks for the super fast lunch delivery!,"Just wanted to say the new crispy tofu bowl was hot, fresh, and delivered in 18 minutes. Keep up the great work!"
+FF-110,Do you offer vegan cheese at Downtown branch?,"Hi, I am planning to order group lunch next Friday and wanted to ask if your Downtown branch carries vegan mozzarella and what hours you open."
+FF-111,Checkout button greyed out on Android,"After selecting pickup at the Westside drive-thru, the green Place Order button stays disabled even though my card and pickup time are filled in."
+FF-112,Refund still pending after 9 days,"My cancelled breakfast order from March 1 was supposed to be refunded within 3-5 business days, but I still do not see the $18.40 credit on my Visa."
+EC-201,Package delivered to wrong apartment,My wireless headphones (#EC-201) show delivered with a photo of a lobby I do not recognize. Please help locate or reship my order.
+EC-202,Received shattered ceramic mug,I opened my box today and the ceramic pour-over kettle arrived cracked into pieces because there was zero bubble wrap inside.
+EC-203,Charged three times after payment timeout,"Your checkout page timed out twice with Error 504, so I refreshed and paid again. Now my bank statement shows three separate $129.00 charges!"
+EC-204,Search filter resets on mobile web,"Whenever I filter sneakers by Size 10 and sort by Price Low-to-High on Safari, scrolling to page 2 wipes all filters and shows random items."
+EC-205,Need GST/VAT invoice for corporate order,Could you send a corrected PDF tax invoice for order #EC-205 with our company VAT number included? The portal download is missing our billing address.
+EC-206,Cannot reset password - email link expired immediately,I have requested four password reset links today and every single link says 'Token expired' the second I click it. Please help me regain access.
+EC-207,Tracking stuck on Label Created for 6 days,"I paid for 2-day express shipping on Monday and the carrier tracking still says 'Shipping label created, awaiting item'. When will this actually ship?"
+EC-208,Wrong shoe size sent in box,"The box label says Women's 7.5, which is what I ordered, but the sneakers inside the box are Men's 10. Need an exchange before my trip on Saturday."
+EC-209,Gift card balance wiped to $0 after error,"I applied my $75 gift card at checkout, the site threw a 500 Internal Server Error, the order never went through, and now my gift card balance says $0.00."
+EC-210,Suggestion for wishlist folders,Love shopping here! It would be awesome if we could organize saved items into custom wishlist folders like Home Office and Gifts.
+EC-211,Unauthorized login alert from another country,I just got an email that someone logged into my account from Moscow and changed my shipping address! Lock my account immediately!
+EC-212,Product images fail to load in dark mode,"When Android dark mode is turned on, product gallery thumbnails on your app turn into blank black squares unless I tap each one."
+FN-301,"Unauthorized $1,450 wire transfer in progress","EMERGENCY: I did NOT authorize a $1,450 wire transfer initiated 3 minutes ago and my password was just changed! Freeze my account immediately!"
+FN-302,ATM cash did not dispense but account debited,"I tried withdrawing $200 at an ATM 30 minutes ago. The machine timed out with no cash dispensed, yet my checking balance dropped by $200."
+FN-303,KYC document upload keeps failing,"I am trying to complete identity verification by uploading my driver's license, and after clicking Submit the spinner spins forever without completing."
+FN-304,Card declined overseas despite travel notice,"I set a travel notice for Japan last week, yet my debit card is getting declined at every train station and restaurant right now. Urgent!"
+FN-305,Duplicate monthly Pro Plan fee,You billed me $19.99 on March 1 and another $19.99 on March 2 for the same Pro Plan wallet tier. Please reverse the extra charge.
+FN-306,Biometric FaceID login crashes app,"Since updating to iOS 19.1 yesterday, enabling FaceID causes the banking app to crash immediately on launch before showing the PIN fallback."
+FN-307,Update legal name after marriage,"Hi, I need to update my legal surname on my brokerage account and upload my marriage certificate. Where can I submit that securely?"
+FN-308,Physical debit card never arrived,It has been 14 business days since I ordered my replacement physical debit card and it still hasn't arrived in the mail.
+FN-309,API webhook returning 502 on payout events,Our merchant integration is receiving 502 Bad Gateway responses when querying /v2/payouts since 08:00 UTC today. Please check if there is a regression.
+FN-310,Question about international SWIFT fees,"Hello, before I send an international transfer next month, could you share your standard fee schedule for USD to EUR SWIFT wires?"
+FN-311,Foreign transaction fee charged on fee-free card,"My Metal tier card advertises 0% foreign transaction fees, yet my London hotel charge includes a 3% FX fee. Please review and credit it back."
